@@ -4,7 +4,7 @@
   "description": "Backend API for Online Exam Quiz System",
   "main": "src/server.js",
   "scripts": {
-    "install": "npm install",
+    "install": "npm install --production",
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
     "seed": "node src/seed.js"
