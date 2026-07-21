@@ -11,7 +11,7 @@ const importSchema = new mongoose.Schema(
     total: { type: Number, default: 0 },
     success: { type: Number, default: 0 },
     failed: { type: Number, default: 0 },
-    errors: [
+    importErrors: [
       {
         row: Number,
         message: String,

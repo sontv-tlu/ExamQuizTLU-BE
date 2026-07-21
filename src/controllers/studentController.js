@@ -157,7 +157,7 @@ exports.importStudents = async (req, res) => {
       total: results.total,
       success: results.success,
       failed: results.failed,
-      errors: results.errors,
+      importErrors: results.errors,
       createdBy: req.user._id,
     });
 
